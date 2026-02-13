@@ -1,0 +1,19 @@
+#board {
+	width: 300px;
+	display: grid;
+	grid-template-columns: repeat(3,1fr);
+	gap: 5px;
+}
+
+.square {
+	width: 100px;
+	height: 100px;
+	font-size: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid black;
+	cursor: pointer;
+
+}
+
